@@ -30,7 +30,7 @@ python bot.py             # publica de verdade
 ## Roadmap
 
 - [x] Etapa 1: `news.py` (RSS)
-- [ ] Etapa 2: `writer.py` (Gemini)
+- [x] Etapa 2: `writer.py` (Gemini)
 - [ ] Etapa 3: `image.py` (Pillow)
 - [ ] Etapa 4: `approve.py` (preview e aprovação)
 - [ ] Etapa 5: `linkedin.py` (OAuth + Images API + Posts API)

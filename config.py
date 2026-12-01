@@ -7,7 +7,11 @@ FEEDS = [
     "https://www.technologyreview.com/topic/artificial-intelligence/feed",
 ]
 
-MAX_NEWS = 5            # quantas notícias mostrar para você escolher
+# Modelo do Gemini. Se der erro de modelo não encontrado, confira o nome atual
+# em aistudio.google.com e troque aqui.
+GEMINI_MODEL = "gemini-flash-latest"
+
+MAX_NEWS = 5           # quantas notícias mostrar para você escolher
 POST_MAX_CHARS = 900    # tamanho alvo do texto
 IMAGE_SIZE = (1200, 1200)
 OUTPUT_DIR = "output"   # onde ficam texto e imagem de cada execução
