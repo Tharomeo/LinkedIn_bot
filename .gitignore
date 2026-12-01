@@ -1,0 +1,17 @@
+# Segredos
+.env
+
+# Saídas geradas pelo bot
+output/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editor / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
