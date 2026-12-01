@@ -29,7 +29,7 @@ python bot.py             # publica de verdade
 
 ## Roadmap
 
-- [ ] Etapa 1: `news.py` (RSS)
+- [x] Etapa 1: `news.py` (RSS)
 - [ ] Etapa 2: `writer.py` (Gemini)
 - [ ] Etapa 3: `image.py` (Pillow)
 - [ ] Etapa 4: `approve.py` (preview e aprovação)
